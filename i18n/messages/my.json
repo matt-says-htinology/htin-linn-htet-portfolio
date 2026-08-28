@@ -1,0 +1,250 @@
+{
+  "metadata": {
+    "siteName": "HTIN LINN HTET",
+    "title": "HTIN LINN HTET — Software Developer",
+    "description": "ကွန်ပျူတာသိပ္ပံကျောင်းသားတစ်ဦးဖြစ်ပြီး real-world full-stack applications များကို တည်ဆောက်နေသူ။"
+  },
+  "theme": {
+    "switchToLight": "အလင်းရောင် အပြင်အဆင်သို့ ပြောင်းရန်",
+    "switchToDark": "အမှောင်အပြင်အဆင်သို့ ပြောင်းရန်"
+  },
+  "navigation": {
+    "label": "ပင်မအညွှန်း",
+    "home": "ပင်မ",
+    "about": "ကျွန်တော့်အကြောင်း",
+    "skills": "ကျွမ်းကျင်မှု",
+    "projects": "Projects",
+    "journey": "ခရီးစဉ်",
+    "contact": "ဆက်သွယ်ရန်",
+    "openMenu": "မီနူး ဖွင့်ရန်",
+    "closeMenu": "မီနူး ပိတ်ရန်"
+  },
+  "actions": {
+    "viewProjects": "Projects များကြည့်ရန်",
+    "viewProject": "Project ကြည့်ရန်",
+    "github": "GitHub",
+    "liveDemo": "Live Demo",
+    "downloadResume": "Resume ဒေါင်းလုဒ်လုပ်ရန်",
+    "contactMe": "ဆက်သွယ်ရန်",
+    "learnMore": "အသေးစိတ် ကြည့်ရန်"
+  },
+  "ui": {
+    "loading": "ဖတ်နေသည်",
+    "save": "သိမ်းရန်",
+    "cancel": "ပယ်ဖျက်ရန်",
+    "close": "ပိတ်ရန်",
+    "next": "ရှေ့သို့",
+    "previous": "ယခင်",
+    "back": "နောက်သို့",
+    "skipToContent": "အကြောင်းအရာဆီသို့ ကျော်သွားရန်",
+    "designSystem": "ဒီဇိုင်းစနစ်"
+  },
+  "hero": {
+    "tagline": "Next.js, React, TypeScript, Prisma နှင့် MySQL တို့ဖြင့် သန့်ရှင်းပြီး ထိန်းသိမ်းရလွယ်ကူသော full-stack applications များကို တည်ဆောက်နေသူတစ်ဦး။",
+    "scrollHint": "ဆက်လေ့လာရန် အောက်သို့ ဆင်းကြည့်ပါ",
+    "profileLabel": "Profile",
+    "studentRole": "Computer Science ကျောင်းသား",
+    "terminalTitle": "terminal.ts",
+    "terminalCommand": "npm run build",
+    "terminalResults": [
+      "Compiled successfully",
+      "TypeScript checked",
+      "Ready for production"
+    ],
+    "terminalVariable": "developer",
+    "terminalNameKey": "name",
+    "terminalRoleKey": "role",
+    "terminalFocusKey": "focus",
+    "terminalFocusValue": "အသုံးဝင်တဲ့ apps များ တည်ဆောက်ခြင်း"
+  },
+  "about": {
+    "eyebrow": "ကျွန်တော့်အကြောင်း",
+    "lead": "မြန်မာနိုင်ငံအခြေစိုက် Computer Science ကျောင်းသားတစ်ဦးဖြစ်ပြီး real-world full-stack applications များကို တည်ဆောက်လေ့လာနေသူ။",
+    "body": "Product အကြံဥာဏ်ကနေ database design နှင့် သန့်ရှင်းပြီး ထိန်းသိမ်းရလွယ်ကူတဲ့ front-end code အထိ full-stack ဖွံ့ဖြိုးတိုးတက်မှု တစ်ခုလုံးကို အာရုံစိုက်နေပါတယ်။ ပြဿနာတွေကို အသေးစား၊ စစ်ဆေးနိုင်တဲ့ အဆင့်တစ်ဆင့်ချင်းစီနဲ့ working software အဖြစ် ပြောင်းလဲတာကို နှစ်သက်ပါတယ်။",
+    "points": [
+      "API design, database နှင့် UI အပါအဝင် web stack တစ်ခုလုံးကို hands-on လုပ်ဆောင်နေ",
+      "သေးငယ်တဲ့ project တွေကို အစအဆုံး ပို့ဆောင်နိုင်ခြင်း",
+      "နည်းပညာအသစ်တွေကို မြန်မြန် သင်ယူပြီး မှတ်တမ်းတင် ရေးသားနေကျ"
+    ],
+    "education": "Computer Science",
+    "panelLabel": "about.ts"
+  },
+  "skills": {
+    "eyebrow": "ကျွမ်းကျင်မှု",
+    "description": "ဆော့ဖ်ဝဲ တည်ဆောက်ဖို့ အသုံးပြုနေတဲ့ နည်းပညာများ။",
+    "groups": {
+      "frontend": {
+        "title": "Frontend",
+        "description": "Modern React tooling များဖြင့် တည်ဆောက်ထားသော user interface များ။"
+      },
+      "backend": {
+        "title": "Backend",
+        "description": "Node.js ဖြင့် API နှင့် server-side logic များ။"
+      },
+      "database": {
+        "title": "Database",
+        "description": "MySQL နှင့် Prisma ဖြင့် relational data modeling များ။"
+      },
+      "tools": {
+        "title": "Tools & Workflow",
+        "description": "ရေးသားခြင်း၊ ပို့ဆောင်ခြင်းနှင့် ပူးပေါင်းဆောင်ရွက်ခြင်းအတွက် သုံးသော tool များ။"
+      }
+    }
+  },
+  "projects": {
+    "eyebrow": "ရွေးချယ်ထားသော လက်ရာများ",
+    "description": "တည်ဆောက်ထားတဲ့ လက်ရာအချို့။ Project အချက်အလက်များကို ယခုအခါ mock အဖြစ် သိမ်းထားပြီး နောက်အဆင့်တွင် database ဆီ ရွှေ့မည်။",
+    "featured": "ထင်ရှားသော",
+    "viewAll": "Project အားလုံး ကြည့်ရန်",
+    "empty": "ဤနေရာတွင် project မရှိသေးပါ။",
+    "categories": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "fullstack": "Full-stack"
+    }
+  },
+  "journey": {
+    "eyebrow": "ခရီးစဉ်",
+    "description": "ကျွန်တော် သင်ယူပြီး တည်ဆောက်ခဲ့တဲ့ မှတ်တိုင်များဆိုင်ရာ timeline အပိုင်း။ ဤအပိုင်းသည် ယခုအခါ placeholder ဖြစ်ပြီး မှတ်တိုင်အစစ်များ ဖြစ်ပေါ်လာသည့်အခါ ဖြည့်စွက်မည်။",
+    "placeholderTitle": "Timeline မကြာမီ ရရှိနိုင်မည်",
+    "placeholderText": "ကျွန်တော့် မှတ်တိုင်များကို စုစည်းမှတ်တမ်းတင်နေပြီး ပုံသဏ္ဌာန် ရလာသည့်အခါ ဤနေရာတွင် ပြသမည်။"
+  },
+  "contact": {
+    "eyebrow": "ဆက်သွယ်ရန်",
+    "description": "မေးခွန်း၊ အကြံဥာဏ် သို့မဟုတ် project တစ်ခု ရှိပါသလား။ ကျွန်တော့်ရဲ့ inbox က အမြဲ ဖွင့်ထားပါတယ် — တတ်နိုင်သမျှ အမြန်ဆုံး ပြန်ကြားပေးပါမယ်။",
+    "headline": "တစ်ခုခုကို အတူတူ တည်ဆောက်ကြမယ်။",
+    "panelLabel": "contact.ts",
+    "formTitle": "စာတစ်စောင် ပို့ရန်",
+    "formDescription": "ယခုအခါ ဤဖောင်သည် သင့်ထည့်သွင်းမှုကို စစ်ဆေးပြီး အတည်ပြုချက် ပြသပါသည်။ Email service နှင့် ချိတ်ဆက်ခြင်းကို နောက်အဆင့်တွင် လုပ်ဆောင်မည်။",
+    "name": "အမည်",
+    "namePlaceholder": "သင့်အမည်",
+    "email": "အီးမေးလ်",
+    "emailPlaceholder": "you@example.com",
+    "subject": "အကြောင်းအရာ",
+    "subjectPlaceholder": "ဘာအကြောင်းလဲ?",
+    "subjectGeneral": "အထွေထွေ",
+    "subjectProject": "Project စုံစမ်းခြင်း",
+    "subjectCollab": "ပူးပေါင်းဆောင်ရွက်ခြင်း",
+    "subjectHello": "နှုတ်ဆက်ခြင်း",
+    "message": "စာတို",
+    "messagePlaceholder": "သင့်အကြံဥာဏ်အကြောင်း ပြောပြပါ...",
+    "submit": "စာပို့ရန်",
+    "success": "ကျေးဇူးတင်ပါတယ်! သင့်စာကို လက်ခံရရှိပါပြီ — တတ်နိုင်သမျှ အမြန်ဆုံး ပြန်ကြားပေးပါမယ်။",
+    "orDirectly": "သို့မဟုတ် တိုက်ရိုက် ဆက်သွယ်ရန်",
+    "errors": {
+      "nameRequired": "သင့်အမည် ထည့်သွင်းပေးပါ။",
+      "nameTooLong": "အမည် ရှည်လွန်းနေပါသည်။",
+      "emailRequired": "အီးမေးလ် ထည့်သွင်းပေးပါ။",
+      "emailInvalid": "အီးမေးလ် ပုံစံမမှန်ပါ။",
+      "messageRequired": "စာတိုတစ်ခု ရေးပေးပါ။",
+      "messageTooLong": "စာတို ရှည်လွန်းနေပါသည်။"
+    }
+  },
+  "footer": {
+    "tagline": "သန့်ရှင်းပြီး ထိန်းသိမ်းရလွယ်ကူတဲ့ ဆော့ဖ်ဝဲကို တစ်ခြေတစ်လှမ်းချင်း တည်ဆောက်နေသူ။",
+    "backToTop": "အပေါ်သို့ ပြန်တက်ရန်",
+    "builtWith": "Next.js, React, TypeScript နှင့် Tailwind CSS ဖြင့် တည်ဆောက်ထားသည်။",
+    "rights": "မူပိုင်ခွင့် အားလုံး လက်ဝယ်ရှိသည်။"
+  },
+  "projectDetail": {
+    "backToProjects": "Projects သို့ ပြန်သွားရန်",
+    "featured": "ထင်ရှားသော",
+    "overview": "ခြုံငုံ သုံးသပ်ချက်",
+    "problem": "ပြဿနာ",
+    "solution": "ဖြေရှင်းချက်",
+    "features": "အဓိက အင်္ဂါရပ်များ",
+    "lessonsLearned": "သင်ခန်းစာများ",
+    "technologies": "နည်းပညာများ",
+    "techStack": "နည်းပညာ Stack",
+    "screenshots": "Screenshot များ",
+    "screenshotsEmpty": "ဤ project တွင် screenshot များ ရှိလာပါက ဤနေရာတွင် ပြသမည်။",
+    "links": "လင့်များ",
+    "github": "အရင်းအမြစ် code",
+    "liveDemo": "Live Demo",
+    "relatedProjects": "ဆက်စပ် ပရောဂျက်များ",
+    "previous": "ယခင် project",
+    "next": "နောက် project",
+    "notFoundTitle": "Project မတွေ့ပါ",
+    "notFoundDescription": "ဤ project မရှိပါ သို့မဟုတ် နေရာရွှေ့ထားပါသည်။"
+  },
+  "designSystem": {
+    "title": "ဒီဇိုင်းစနစ်",
+    "description": "Midnight Developer နှင့် Clean Light — အပြင်အဆင်နှင့် ဘာသာစကား စစ်ဆေးသည့် စာမျက်နှာ။",
+    "themeBehavior": "အပြင်အဆင် ပြုမူမှု",
+    "themeBehaviorDescription": "အောက်ပါအချက်များသည် Phase 3 လိုအပ်ချက်များနှင့် သက်ဆိုင်သည်။",
+    "howToVerify": "Theme စနစ်ကို မည်သို့ စစ်ဆေးရမည်",
+    "checklist": {
+      "toggle": "အပေါ်ရှိ ခလုတ်ကို နှိပ်ကြည့်ပါ — စာမျက်နှာတစ်ခုလုံး Midnight (dark) နှင့် Clean Light အကြား ပြောင်းလဲသွားရမည်။",
+      "reload": "စာမျက်နှာကို ပြန်ဖွင့်ကြည့်ပါ — ရွေးချယ်ထားသည့် အပြင်အဆင်ကို localStorage မှ ပြန်ထုတ်ပြရမည် (persistence)။",
+      "system": "localStorage ကို ရှင်းလင်းပြီး ပြန်ဖွင့်ကြည့်ပါ — OS ၏ နှစ်သက်ချက် (prefers-color-scheme) ကို အသုံးပြုရမည် (system preference)။",
+      "noFlash": "ပြောင်းလဲနေစဉ် စာမျက်နှာကို အသစ်ပြန်ဖွင့်ကြည့်ပါ — ပထမဆုံးပြသချိန်တွင် အဖြူရောင် flash မပေါ်ရပါ (no-flash)။",
+      "hydration": "Browser console ကို ဖွင့်ကြည့်ပါ — ပထမဆုံးဖွင့်ချိန်တွင် hydration warning မရှိရပါ။",
+      "keyboard": "ခလုတ်ဆီသို့ Tab နှိပ်၍ သွားကြည့်ပါ — focus ring ပေါ်ရမည်; Enter သို့မဟုတ် Space နှိပ်၍ ပြောင်းနိုင်သည် (keyboard support)။",
+      "reducedMotion": "OS တွင် “reduce motion” ကို ဖွင့်ပါ — theme နှင့် hover transitions များ ပိတ်သွားရမည်။"
+    },
+    "colors": "အရောင်များ",
+    "typography": "စာလုံးပုံစံများ",
+    "typographyBody": "Inter ဖြင့် ရေးသားထားသော body text များ။ ၎င်းသည် active theme ၏ foreground အရောင်ကို အသုံးပြုသောကြောင့် Midnight နှင့် Clean Light နှစ်မျိုးလုံးတွင် မှန်ကန်စွာ ပြောင်းလဲပြသမည်။",
+    "typographyMono": "const slug = slugify(\"Theme System\"); // JetBrains Mono",
+    "typographyMyanmar": "မြန်မာစာ — font stack တွင် Noto Sans Myanmar ကို fallback အဖြစ် သုံးထားသည်။",
+    "buttons": "ခလုတ်များ",
+    "cardsBadges": "ကတ်များနှင့် တံဆိပ်များ",
+    "forms": "ဖောင်ပုံစံများ",
+    "formTitle": "ဆက်သွယ်ရန် ဖောင်နမူနာ",
+    "formDescription": "Label, input, textarea နှင့် select များကို theme အလိုက် ပုံစံချထားသည်။",
+    "formName": "အမည်",
+    "formNamePlaceholder": "HTIN LINN HTET",
+    "formEmail": "အီးမေးလ်",
+    "formEmailPlaceholder": "you@example.com",
+    "formSubject": "အကြောင်းအရာ",
+    "formSubjectPlaceholder": "အကြောင်းအရာ ရွေးချယ်ပါ",
+    "formSubjectHello": "နှုတ်ဆက်ရန်",
+    "formSubjectProject": "ပရောဂျက် စုံစမ်းရန်",
+    "formSubjectCollab": "ပူးပေါင်းဆောင်ရွက်ရန်",
+    "formMessage": "စာတို",
+    "formMessagePlaceholder": "သင့်အကြံဥာဏ်အကြောင်း ပြောပြပါ...",
+    "formSubmit": "စာပို့ရန်",
+    "formSubmitted": "စာပို့ပြီးပါပြီ",
+    "tabs": "တက်ဘ်များ",
+    "tabProjects": "Projects",
+    "tabSkills": "ကျွမ်းကျင်မှုများ",
+    "tabContact": "ဆက်သွယ်ရန်",
+    "tabProjectsContent": "တည်ဆောက်ပြီးသား ပရောဂျက်များစာရင်း ဤနေရာတွင် ထည့်သွင်းမည်။",
+    "tabSkillsContent": "TypeScript, React, Next.js နှင့် SQL များ။",
+    "tabContactContent": "အောက်ရှိ လူမှုကွန်ရက် လင့်များမှတစ်ဆင့် ဆက်သွယ်နိုင်ပါသည်။",
+    "table": "ဇယား",
+    "tableCaption": "ပရောဂျက် အခြေအနေ ခြုံငုံကြည့်ရှုမှု",
+    "tableProject": "ပရောဂျက်",
+    "tableStack": "နည်းပညာစုစည်းမှု",
+    "tableStatus": "အခြေအနေ",
+    "tableStatusInProgress": "လုပ်ဆောင်နေဆဲ",
+    "tableStatusShipped": "ပြီးစီး",
+    "tableStatusArchived": "သိမ်းဆည်းပြီး",
+    "dialogsMenusToasts": "ဒိုင်ယာလော့၊ မီနူးနှင့် အသိပေးချက်များ",
+    "dialogOpen": "ဒိုင်ယာလော့ ဖွင့်ရန်",
+    "dialogTitle": "လုပ်ဆောင်ချက် အတည်ပြုရန်",
+    "dialogDescription": "ဤဒိုင်ယာလော့သည် active theme ၏ popover tokens များကို အသုံးပြုသည်။",
+    "dialogConfirm": "အတည်ပြုရန်",
+    "dialogConfirmed": "အတည်ပြုပြီးပါပြီ",
+    "menuOpen": "မီနူး ဖွင့်ရန်",
+    "menuLabel": "အကောင့်",
+    "menuProfile": "ပရိုဖိုင်",
+    "menuSettings": "ဆက်တင်များ",
+    "menuSignOut": "ထွက်ရန်",
+    "toastInfo": "အချက်အလက် အသိပေးချက်",
+    "toastWarning": "သတိပေးချက်",
+    "toastError": "အမှားအသိပေးချက်",
+    "socialLinks": "လူမှုကွန်ရက် လင့်များ",
+    "sampleProjects": "Portfolio ပရောဂျက်",
+    "sampleProjectsDescription": "theme နှင့်အညီ tokens များ ပြောင်းလဲကြောင်း စစ်ဆေးရန် နမူနာကတ်။",
+    "viewProject": "ပရောဂျက် ကြည့်ရန်",
+    "compactCard": "ကျစ်လစ်သော ကတ်",
+    "compactCardDescription": "status တံဆိပ်ပါသော အရွယ်ငယ် card အမျိုးအစား။",
+    "statusCleanLight": "Clean Light"
+  },
+  "notFound": {
+    "title": "စာမျက်နှာ မတွေ့ပါ",
+    "description": "သင်ရှာဖွေနေသည့် စာမျက်နှာ မရှိပါ။",
+    "backHome": "ပင်မစာမျက်နှာသို့ ပြန်သွားရန်"
+  }
+}

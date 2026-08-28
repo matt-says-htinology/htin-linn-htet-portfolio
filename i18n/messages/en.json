@@ -1,0 +1,246 @@
+{
+  "metadata": {
+    "siteName": "Htin Linn Htet",
+    "title": "Htin Linn Htet — Junior Software Developer",
+    "description": "Junior software developer building clean, maintainable web applications with React, Next.js, TypeScript, Python, PHP, Java, and Tailwind CSS."
+  },
+  "theme": {
+    "switchToLight": "Switch to light theme",
+    "switchToDark": "Switch to dark theme"
+  },
+  "navigation": {
+    "label": "Main navigation",
+    "work": "Work",
+    "home": "Home",
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "journey": "Journey",
+    "contact": "Contact",
+    "resume": "Resume",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "actions": {
+    "viewProjects": "View Projects",
+    "viewProject": "View Project",
+    "github": "GitHub",
+    "liveDemo": "Live Demo",
+    "downloadResume": "Download Resume",
+    "contactMe": "Contact Me",
+    "learnMore": "Learn More"
+  },
+  "ui": {
+    "loading": "Loading",
+    "save": "Save",
+    "cancel": "Cancel",
+    "close": "Close",
+    "next": "Next",
+    "previous": "Previous",
+    "back": "Back",
+    "skipToContent": "Skip to content",
+    "designSystem": "Design system"
+  },
+  "hero": {
+    "tagline": "I build clean, maintainable web applications with React, Next.js, TypeScript, Python, PHP, Java, and Tailwind CSS.",
+    "scrollHint": "Scroll to explore",
+    "profileLabel": "Profile",
+    "terminalTitle": "terminal.ts",
+    "terminalCommand": "npm run build",
+    "terminalResults": [
+      "Compiled successfully",
+      "TypeScript checked",
+      "Ready for production"
+    ],
+    "terminalVariable": "developer",
+    "terminalNameKey": "name",
+    "terminalRoleKey": "role",
+    "terminalFocusKey": "focus",
+    "terminalFocusValue": "Building useful apps"
+  },
+  "about": {
+    "eyebrow": "About",
+    "lead": "Just a boy who fell in love with code — turning late-night ideas into something real, learning from every bug, every failure, and every line I write.",
+    "panelLabel": "about.ts"
+  },
+  "strengths": {
+    "eyebrow": "Strengths",
+    "description": "The things that keep me going, keep me curious, and keep me shipping."
+  },
+  "skills": {
+    "eyebrow": "Skills",
+    "description": "Technologies I use to build and ship software.",
+    "groups": {
+      "frontend": {
+        "title": "Frontend",
+        "description": "User interfaces built with modern React tooling."
+      },
+      "languages": {
+        "title": "Languages",
+        "description": "The languages I reach for when I need to get things done."
+      }
+    }
+  },
+  "projects": {
+    "eyebrow": "Selected Work",
+    "description": "A few things I've built and shipped.",
+    "featured": "Featured",
+    "viewAll": "View all projects",
+    "empty": "No projects here yet.",
+    "emptyDescription": "Projects are on the way. I'm building, learning, and shipping — and I'll surface them here as they take shape.",
+    "categories": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "fullstack": "Full-stack"
+    }
+  },
+  "journey": {
+    "eyebrow": "Journey",
+    "description": "A timeline of my learning and building milestones. This section is a placeholder for now — it will be filled in as real milestones happen.",
+    "placeholderTitle": "Timeline coming soon",
+    "placeholderText": "I'm keeping track of my milestones and will surface them here once they take shape."
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "description": "Have a question, an idea, or a project in mind? My inbox is always open — I'll get back to you as soon as I can.",
+    "headline": "Let's build something.",
+    "panelLabel": "contact.ts",
+    "formTitle": "Send a message",
+    "formDescription": "No backend yet — submitting opens your own email app with this message pre-filled, ready to send.",
+    "name": "Name",
+    "namePlaceholder": "Your name",
+    "email": "Email",
+    "emailPlaceholder": "you@example.com",
+    "subject": "Subject",
+    "subjectPlaceholder": "What's this about?",
+    "subjectGeneral": "General",
+    "subjectProject": "Project inquiry",
+    "subjectCollab": "Collaboration",
+    "subjectHello": "Say hello",
+    "message": "Message",
+    "messagePlaceholder": "Tell me about your idea...",
+    "submit": "Send message",
+    "preparing": "Opening your email…",
+    "mailtoOpened": "Your email app should open with your message pre-filled.",
+    "mailtoFailed": "Couldn't open your email app — email me directly at {email} instead.",
+    "orDirectly": "Or reach me directly",
+    "errors": {
+      "nameRequired": "Please tell me your name.",
+      "nameTooLong": "That name is too long.",
+      "emailRequired": "Please add your email.",
+      "emailInvalid": "That doesn't look like a valid email.",
+      "messageRequired": "Please write a short message.",
+      "messageTooLong": "That message is too long."
+    }
+  },
+  "footer": {
+    "tagline": "Building clean, maintainable software — one small step at a time.",
+    "backToTop": "Back to top",
+    "builtWith": "Built with Next.js, React, TypeScript, and Tailwind CSS.",
+    "rights": "All rights reserved.",
+    "navigateTitle": "Navigate",
+    "connectTitle": "Connect",
+    "resumeTitle": "Resume"
+  },
+  "projectDetail": {
+    "backToProjects": "Back to projects",
+    "featured": "Featured",
+    "overview": "Overview",
+    "problem": "The problem",
+    "solution": "The solution",
+    "features": "Key features",
+    "lessonsLearned": "Lessons learned",
+    "technologies": "Technologies",
+    "techStack": "Tech Stack",
+    "screenshots": "Screenshots",
+    "screenshotsEmpty": "Screenshots will appear here once this project has them.",
+    "links": "Links",
+    "github": "Source code",
+    "liveDemo": "Live demo",
+    "relatedProjects": "Related projects",
+    "previous": "Previous project",
+    "next": "Next project",
+    "notFoundTitle": "Project not found",
+    "notFoundDescription": "This project doesn't exist or was moved."
+  },
+  "designSystem": {
+    "title": "Design System",
+    "description": "Midnight Developer and Clean Light — theme and locale verification page.",
+    "themeBehavior": "Theme behavior",
+    "themeBehaviorDescription": "Each item below maps to a Phase 3 requirement.",
+    "howToVerify": "How to verify the theme system",
+    "checklist": {
+      "toggle": "Toggle the switcher above — the whole page should restyle between Midnight (dark) and Clean Light.",
+      "reload": "Reload the page — your choice must be restored from localStorage (persistence).",
+      "system": "Clear localStorage, then reload — the OS preference (prefers-color-scheme) must be applied (system preference).",
+      "noFlash": "Hard reload while toggling — no white flash on first paint (no-flash via the next-themes inline script).",
+      "hydration": "Open the browser console — no hydration warnings on first load.",
+      "keyboard": "Tab to the switcher — a focus ring must appear; press Enter or Space to toggle (keyboard support).",
+      "reducedMotion": "Enable “reduce motion” at the OS level — theme and hover transitions must be disabled."
+    },
+    "colors": "Colors",
+    "typography": "Typography",
+    "typographyBody": "Body copy in Inter. It inherits the foreground color from the active theme, so it flips correctly in both Midnight and Clean Light.",
+    "typographyMono": "const slug = slugify(\"Theme System\"); // JetBrains Mono",
+    "typographyMyanmar": "Noto Sans Myanmar is wired into the font stack, ready for future multilingual support.",
+    "buttons": "Buttons",
+    "cardsBadges": "Cards and badges",
+    "forms": "Forms",
+    "formTitle": "Contact form preview",
+    "formDescription": "Labels, inputs, textareas, and selects styled by the theme.",
+    "formName": "Name",
+    "formNamePlaceholder": "Htin Linn Htet",
+    "formEmail": "Email",
+    "formEmailPlaceholder": "you@example.com",
+    "formSubject": "Subject",
+    "formSubjectPlaceholder": "Select a subject",
+    "formSubjectHello": "Say hello",
+    "formSubjectProject": "Project inquiry",
+    "formSubjectCollab": "Collaboration",
+    "formMessage": "Message",
+    "formMessagePlaceholder": "Tell me about your idea...",
+    "formSubmit": "Send message",
+    "formSubmitted": "Form submitted",
+    "tabs": "Tabs",
+    "tabProjects": "Projects",
+    "tabSkills": "Skills",
+    "tabContact": "Contact",
+    "tabProjectsContent": "A list of shipped projects goes here.",
+    "tabSkillsContent": "TypeScript, React, Next.js, and SQL.",
+    "tabContactContent": "Reach out through the social links below.",
+    "table": "Table",
+    "tableCaption": "Project status overview",
+    "tableProject": "Project",
+    "tableStack": "Stack",
+    "tableStatus": "Status",
+    "tableStatusInProgress": "In progress",
+    "tableStatusShipped": "Shipped",
+    "tableStatusArchived": "Archived",
+    "dialogsMenusToasts": "Dialogs, menus, and toasts",
+    "dialogOpen": "Open dialog",
+    "dialogTitle": "Confirm action",
+    "dialogDescription": "This dialog inherits the popover tokens of the active theme.",
+    "dialogConfirm": "Confirm",
+    "dialogConfirmed": "Action confirmed",
+    "menuOpen": "Open menu",
+    "menuLabel": "Account",
+    "menuProfile": "Profile",
+    "menuSettings": "Settings",
+    "menuSignOut": "Sign out",
+    "toastInfo": "Info message",
+    "toastWarning": "Warning message",
+    "toastError": "Error message",
+    "socialLinks": "Social links",
+    "sampleProjects": "Portfolio project",
+    "sampleProjectsDescription": "A sample card to confirm tokens flip with the theme.",
+    "viewProject": "View project",
+    "compactCard": "Compact card",
+    "compactCardDescription": "The small card variant with a status badge.",
+    "statusCleanLight": "Clean Light"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "The page you are looking for does not exist.",
+    "backHome": "Back to home"
+  }
+}
